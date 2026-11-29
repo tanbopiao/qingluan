@@ -33,6 +33,9 @@ The upstream project has been effectively dormant: the last commit to `main` was
 
 ```bash
 # pip
+
+![upstream](https://github.com/httpie/cli) · license `BSD-3-Clause` · community preservation fork
+
 pip install httpie
 
 # pipx (recommended for CLI tools)
